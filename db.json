@@ -1,0 +1,66 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Original Green",
+      "tagline": "Unleash the beast",
+      "category": "Energy",
+      "price": 120,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=900&q=85",
+      "description": "A bold classic-inspired energy drink concept."
+    },
+    {
+      "id": "2",
+      "name": "Ultra Zero",
+      "tagline": "Zero sugar. Full attitude.",
+      "category": "Zero Sugar",
+      "price": 140,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1581636625402-29b2a704ef13?w=900&q=85",
+      "description": "A crisp, zero-sugar inspired refreshment concept."
+    },
+    {
+      "id": "3",
+      "name": "Mango Rush",
+      "tagline": "Tropical chaos",
+      "category": "Juice",
+      "price": 150,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=900&q=85",
+      "description": "A tropical mango-inspired fruit energy concept."
+    },
+    {
+      "id": "4",
+      "name": "Punch Mode",
+      "tagline": "Turn up the intensity",
+      "category": "Energy",
+      "price": 135,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=900&q=85",
+      "description": "A punchy fruit-inspired energy drink concept."
+    },
+    {
+      "id": "5",
+      "name": "Blue Voltage",
+      "tagline": "Make waves",
+      "category": "Energy",
+      "price": 145,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=85",
+      "description": "A cool citrus-inspired energy drink concept."
+    },
+    {
+      "id": "6",
+      "name": "Night Shift",
+      "tagline": "Own the night",
+      "category": "Zero Sugar",
+      "price": 140,
+      "size": "350 ml",
+      "image": "https://images.unsplash.com/photo-1532634896-26909d0d4b85?w=900&q=85",
+      "description": "A sleek, zero-sugar inspired night-time concept."
+    }
+  ],
+  "orders": [],
+  "messages": []
+}
